@@ -1,2 +1,2 @@
 import streamlit as st
-st.header('Giang Giang Giang Giang Giang Giang Giang Giang Giang Giang Giang Giang Giang')
+st.write('Giang Giang Giang Giang Giang Giang Giang Giang Giang Giang Giang Giang Giang')
